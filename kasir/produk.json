@@ -1,0 +1,14 @@
+{
+  "nama_toko": "Esthio",
+  "promo": {
+    "qty": 2,
+    "harga": 18000,
+    "label": "Beli 2 cuma Rp 18.000 (boleh campur rasa)"
+  },
+  "produk": [
+    { "id": "cookies",    "nama": "Cookies & Cream",  "harga": 10000, "gambar": "img/cookies.jpg",    "warna": "#f6e7d0" },
+    { "id": "coklat",     "nama": "Chocolate",        "harga": 10000, "gambar": "img/coklat.jpg",     "warna": "#ecd9d2" },
+    { "id": "strawberry", "nama": "Strawberry",       "harga": 10000, "gambar": "img/strawberry.jpg", "warna": "#fde4e6" },
+    { "id": "matcha",     "nama": "Matcha Green Tea", "harga": 10000, "gambar": "img/matcha.jpg",     "warna": "#dcf3e4" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Kasir Esthio",
+  "short_name": "Kasir",
+  "start_url": "/kasir/",
+  "scope": "/kasir/",
+  "display": "standalone",
+  "background_color": "#fff8f2",
+  "theme_color": "#855300",
+  "icons": [{ "src": "img/icon-256.png", "sizes": "256x256", "type": "image/png" }]
+}
